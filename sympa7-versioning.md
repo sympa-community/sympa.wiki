@@ -15,15 +15,15 @@ Format is one of following:
 
 A version number consists of following parts:
 
-  * <major> is major version number. It is always `7`.
+  * `<major>` is major version number. It is always `7`.
 
-  * <minor> is minor version number. It should be increased whenever significant change or addition is made.
+  * `<minor>` is minor version number. It should be increased whenever significant change or addition is made.
 
-  * <pre> and <micro> should not coexist.
+  * `<pre>` and `<micro>` should not coexist.
 
-      * <pre> is pre-release version. `alpha`, `beta` or either of them suffixed by number, e.g. `alpha11`, `beta3`.
+      * `<pre>` is pre-release version. `alpha`, `beta` or either of them suffixed by number, e.g. `alpha11`, `beta3`.
 
-      * <micro> is patch level. It should begin with `0` by each minor version, and should be increased when insignificant change or fix is made.
+      * `<micro>` is patch level. It should begin with `0` by each minor version, and should be increased when insignificant change or fix is made.
 
 ### _Bad_ examples
 
@@ -31,10 +31,10 @@ These are bad examples and should not really be used.
 
   * `7.0`
 
-    No <pre> nor <micro>.
+    No `<pre>` nor `<micro>`.
 
   * `7.1.2-beta`
   * `7.1-beta2.0`
 
-    Both <pre> and <micro> appear.
+    Both `<pre>` and `<micro>` appear.
 
