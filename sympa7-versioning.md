@@ -2,7 +2,8 @@ Sympa 7 versioning scheme [DRAFT]
 =========================
 
 Here versioning scheme for Sympa 7 is described.
-This is *not* applied to prior versions of Sympa, 6.2.x and earlier.
+
+  * Note that __this scheme is *not* applied to prior versions of Sympa, 6.2.x and earlier__.
 
 Format is one of following:
 
