@@ -39,3 +39,6 @@ These are bad examples and should not really be used.
 
     Both `<pre>` and `<micro>` appear.
 
+  * `7.1.22.1`
+  
+    Has the level lower than patch level (patch level with multiple columns does not matter).
