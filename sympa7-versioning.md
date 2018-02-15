@@ -19,7 +19,7 @@ A version number consists of following parts:
 
   * `<minor>` is minor version number. It should be increased whenever significant change or addition is made.
 
-  * `<pre>` and `<micro>` should not coexist.
+  * One of `<pre>` and `<micro>` should exist.
 
       * `<pre>` is pre-release version. `alpha`, `beta` or either of them suffixed by number, e.g. `alpha11`, `beta3`.
 
