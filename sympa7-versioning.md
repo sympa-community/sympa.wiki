@@ -3,9 +3,7 @@ Sympa 7 versioning scheme [DRAFT]
 
 Here versioning scheme for Sympa 7 is described.
 
-  * Note that __this scheme is *not* applied to prior versions of Sympa, 6.2.x and earlier__.
-
-Format is one of following:
+Format of version string is one of following:
 
 ```
 <major>.<minor>-<pre>
@@ -14,17 +12,17 @@ Format is one of following:
 <major>.<minor>.<micro>
 ```
 
-A version number consists of following parts:
+A version string consists of following parts:
 
   * `<major>` is major version number. It is always `7`.
 
-  * `<minor>` is minor version number. It should be increased whenever significant change or addition is made.
+  * `<minor>` is minor version number. It should be increased whenever significant changes or additions are made.
 
   * One of `<pre>` and `<micro>` should exist.
 
       * `<pre>` is pre-release version. `alpha`, `beta` or either of them suffixed by number, e.g. `alpha11`, `beta3`.
 
-      * `<micro>` is patch level. It should begin with `0` by each minor version, and should be increased when insignificant change or fix is made.
+      * `<micro>` is post-release patch level. It should begin with `0` by each minor version, and should be increased when insignificant changes or fixes are made.
 
 ### _Bad_ examples
 
@@ -35,6 +33,7 @@ These are bad examples and should not really be used.
     No `<pre>` nor `<micro>`.
 
   * `7.1.2-beta`
+  * `7.1-beta.2`
   * `7.1-beta2.0`
 
     Both `<pre>` and `<micro>` appear.
@@ -42,3 +41,9 @@ These are bad examples and should not really be used.
   * `7.1.22.1`
   
     Has the level lower than patch level (patch level with multiple columns does not matter).
+
+Application
+-----------
+
+  * This scheme will be applied to pre-release and later versions of Sympa 7.　Note that __this scheme is *not* applied to prior versions of Sympa, 6.2.x and earlier__.
+  * However, until the community will have reached a consensus that the first stable version of Sympa 7 should be released, `7.0-alpha`_`n`_ will solely be used as version string.
