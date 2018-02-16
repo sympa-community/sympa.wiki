@@ -45,8 +45,8 @@ These are bad examples and should not really be used.
 Application
 -----------
 
-  * This scheme will be applied to pre-release and later versions of Sympa 7.
-    Note that __this scheme is *not* applied to prior versions of Sympa, 6.2.x and earlier__.
+  * This scheme will be applied to pre-release and stable versions of Sympa 7.
+    Note that this scheme is *not* applied to prior versions of Sympa, 6.2.x and earlier.
 
   * However, until the community will have reached a consensus that the first stable version of Sympa 7 should be released,
     `7.0-alpha<n>` (`<n>` is a number) will solely be used as version string.
