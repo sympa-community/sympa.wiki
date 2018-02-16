@@ -49,4 +49,4 @@ Application
     Note that __this scheme is *not* applied to prior versions of Sympa, 6.2.x and earlier__.
 
   * However, until the community will have reached a consensus that the first stable version of Sympa 7 should be released,
-    `7.0-alpha`_`n`_ will solely be used as version string.
+    `7.0-alpha<n>` (`<n>` is a number) will solely be used as version string.
