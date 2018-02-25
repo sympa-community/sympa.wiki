@@ -24,7 +24,8 @@ A version string consists of following parts:
 
       * `<micro>` is post-release patch level. It should begin with `0` by each minor version, and should be increased when insignificant changes or fixes are made.
 
-### Examples
+Examples
+--------
 
   * `7.0.0`
 
