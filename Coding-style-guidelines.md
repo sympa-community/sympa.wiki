@@ -1,3 +1,5 @@
+The coding style is periodically enforced with [perltidy](https://metacpan.org/dist/Perl-Tidy/view/bin/perltidy). You will find here a description of the perltidy rules used in Sympa.
+
 Based on the [perltidy configuration file](https://github.com/sympa-community/sympa/blob/sympa-6.2/doc/dot.perltidyrc):
 
 | Perltidy’s option | Meaning |
